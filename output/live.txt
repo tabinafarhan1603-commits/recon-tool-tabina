@@ -1,0 +1,7 @@
+https://www.tesla.com [200] [Electric Cars, Solar & Clean Energy | Tesla]
+https://shop.tesla.com [200] [Tesla Shop]
+https://www.microsoft.com [200] [Microsoft – Cloud, Computers, Apps & Gaming]
+https://www.github.com [200] [GitHub: Let's build from here]
+https://www.google.com [200] [Google]
+https://stackoverflow.com [200] [Stack Overflow - Where Developers Learn, Share, & Build Careers]
+https://api.stackoverflow.com [200] [Stack Exchange API]

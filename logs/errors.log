@@ -1,0 +1,3 @@
+[[34mINF[0m] Detected old /home/kali/.config/subfinder/config.yaml config file, trying to migrate providers to /home/kali/.config/subfinder/provider-config.yaml
+[[34mINF[0m] Migration successful from /home/kali/.config/subfinder/config.yaml to /home/kali/.config/subfinder/provider-config.yaml.
+[0;31m[ERROR][0m 2025-11-14 22:07:25 - HTTPX failed to check live hosts
